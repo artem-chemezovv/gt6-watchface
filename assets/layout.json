@@ -1,0 +1,152 @@
+{
+  "name": "Orbit",
+  "device": "HUAWEI WATCH GT 6 / GT 6 Pro",
+  "resolution": [
+    466,
+    466
+  ],
+  "center": [
+    233.0,
+    233.0
+  ],
+  "layers_bottom_to_top": [
+    {
+      "type": "background",
+      "file": "background.png",
+      "pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "data_digits",
+      "id": "date",
+      "files": "digits/0-9.png",
+      "digit_size": [
+        16,
+        24
+      ],
+      "center": [
+        341.0,
+        233.0
+      ],
+      "digits": 2,
+      "source": "Day of month"
+    },
+    {
+      "type": "data_digits",
+      "id": "steps",
+      "files": "digits/0-9.png",
+      "digit_size": [
+        16,
+        24
+      ],
+      "align": "center",
+      "center": [
+        171.0,
+        313.0
+      ],
+      "digits": 5,
+      "source": "Steps"
+    },
+    {
+      "type": "data_digits",
+      "id": "heart_rate",
+      "files": "digits/0-9.png",
+      "digit_size": [
+        16,
+        24
+      ],
+      "align": "center",
+      "center": [
+        295.0,
+        313.0
+      ],
+      "digits": 3,
+      "source": "Heart rate"
+    },
+    {
+      "type": "pointer_hour",
+      "file": "hand_hour.png",
+      "size": [
+        22,
+        148
+      ],
+      "pivot_in_image": [
+        11,
+        122
+      ],
+      "rotation_center_on_screen": [
+        233.0,
+        233.0
+      ]
+    },
+    {
+      "type": "pointer_minute",
+      "file": "hand_minute.png",
+      "size": [
+        18,
+        208
+      ],
+      "pivot_in_image": [
+        9,
+        182
+      ],
+      "rotation_center_on_screen": [
+        233.0,
+        233.0
+      ]
+    },
+    {
+      "type": "pointer_second",
+      "file": "hand_second.png",
+      "size": [
+        16,
+        262
+      ],
+      "pivot_in_image": [
+        8,
+        218
+      ],
+      "rotation_center_on_screen": [
+        233.0,
+        233.0
+      ]
+    },
+    {
+      "type": "image",
+      "file": "center_cap.png",
+      "pos": [
+        221.0,
+        221.0
+      ]
+    }
+  ],
+  "aod": [
+    {
+      "type": "background",
+      "file": "aod_background.png",
+      "pos": [
+        0,
+        0
+      ]
+    },
+    {
+      "type": "pointer_hour",
+      "file": "hand_hour_aod.png",
+      "pivot_in_image": [
+        11,
+        122
+      ]
+    },
+    {
+      "type": "pointer_minute",
+      "file": "hand_minute_aod.png",
+      "pivot_in_image": [
+        9,
+        182
+      ]
+    }
+  ],
+  "preview": "preview.png"
+}
